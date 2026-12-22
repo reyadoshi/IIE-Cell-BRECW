@@ -35,6 +35,8 @@ export const metadata: Metadata = {
     "Explore the IIE Cell Students Club at Bhoj Reddy Engineering College for Women: leadership positions, responsibilities, innovation pathways and a proposed operating framework.",
   icons: {
     icon: `${BASE_PATH}/assets/images/brecw-logo.png`,
+    shortcut: `${BASE_PATH}/assets/images/brecw-logo.png`,
+    apple: `${BASE_PATH}/assets/images/brecw-logo.png`,
   },
 };
 
