@@ -26,6 +26,20 @@ body {
   background-color: var(--bg-paper);
   color: var(--ink);
   overflow-x: hidden;
+  cursor: default;
+}
+
+* {
+  cursor: inherit;
+}
+
+a,
+button,
+[role="button"],
+a *,
+button *,
+[role="button"] * {
+  cursor: pointer;
 }
 
 /* Subtle architectural paper grain */
