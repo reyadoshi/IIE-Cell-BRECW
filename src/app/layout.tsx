@@ -27,12 +27,14 @@ const barlowCondensed = Barlow_Condensed({
   weight: ["700", "800"],
 });
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
+
 export const metadata: Metadata = {
   title: "IIE Cell · Students Club | BRECW",
   description:
     "Explore the IIE Cell Students Club at Bhoj Reddy Engineering College for Women: leadership positions, responsibilities, innovation pathways and a proposed operating framework.",
   icons: {
-    icon: "/assets/images/brecw-logo.png",
+    icon: `${BASE_PATH}/assets/images/brecw-logo.png`,
   },
 };
 

@@ -1,7 +1,6 @@
 "use client";
 
 import { useEffect, useRef, useState } from "react";
-import Image from "next/image";
 import { ArrowDown, ArrowUpRight, X } from "lucide-react";
 import { AnimatePresence, motion } from "framer-motion";
 import gsap from "gsap";
@@ -17,6 +16,7 @@ const MENU_ITEMS = [
   { num: "05", label: "Operating Framework", href: "#framework" },
 ];
 
+const BASE_PATH = process.env.NEXT_PUBLIC_BASE_PATH || "";
 const FLIP_WORDS = ["FOR TOMORROW.", "TOGETHER."];
 
 export function LumeHeroStage() {
@@ -110,8 +110,8 @@ export function LumeHeroStage() {
             rel="noreferrer"
             className="flex items-center gap-2.5"
           >
-            <Image
-              src="/assets/images/brecw-logo.png"
+            <img
+              src={`${BASE_PATH}/assets/images/brecw-logo.png`}
               alt="BRECW emblem"
               width={32}
               height={32}
@@ -130,8 +130,8 @@ export function LumeHeroStage() {
 
         <div className="flex items-center gap-3">
           <div className="hidden items-center gap-1.5 rounded-full border border-black/15 bg-white px-2.5 py-1 sm:flex">
-            <Image
-              src="/assets/images/naac-a.png"
+            <img
+              src={`${BASE_PATH}/assets/images/naac-a.png`}
               alt="NAAC A Grade"
               width={20}
               height={16}
@@ -352,8 +352,8 @@ export function LumeHeroStage() {
           >
             <div className="flex items-center justify-between border-b border-black/15 pb-5">
               <div className="flex items-center gap-3">
-                <Image
-                  src="/assets/images/brecw-logo.png"
+                <img
+                  src={`${BASE_PATH}/assets/images/brecw-logo.png`}
                   alt="BRECW emblem"
                   width={32}
                   height={32}
