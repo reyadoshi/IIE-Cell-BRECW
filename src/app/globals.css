@@ -1,0 +1,50 @@
+@import "tailwindcss";
+
+:root {
+  --bg-paper: #f7f5f0;
+  --bg-travertine: #ede9df;
+  --ink: #0d0d0c;
+  --muted: #57534e;
+  --cobalt: #1e40af;
+  --cobalt-bright: #2563eb;
+  --terracotta: #d97706;
+  --line: rgba(13, 13, 12, 0.12);
+}
+
+@theme inline {
+  --font-sans: var(--font-dm-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-display: var(--font-manrope), -apple-system, BlinkMacSystemFont, sans-serif;
+  --font-serif: var(--font-serif-display), Georgia, serif;
+}
+
+html {
+  scroll-padding-top: 72px;
+}
+
+body {
+  font-family: var(--font-dm-sans), -apple-system, BlinkMacSystemFont, sans-serif;
+  background-color: var(--bg-paper);
+  color: var(--ink);
+  overflow-x: hidden;
+}
+
+/* Subtle architectural paper grain */
+.paper-grain {
+  background-image: radial-gradient(rgba(13, 13, 12, 0.045) 0.75px, transparent 0.75px);
+  background-size: 16px 16px;
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html {
+    scroll-behavior: auto;
+  }
+}
+
+@media print {
+  .no-print {
+    display: none !important;
+  }
+  body {
+    background: #f7f5f0 !important;
+  }
+}
